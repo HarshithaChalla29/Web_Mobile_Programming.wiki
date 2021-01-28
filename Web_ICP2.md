@@ -32,10 +32,13 @@ span elements, two different types of lists, images, video with controls like pa
 **footer, images and hyperlinks**
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/footer.png)
 
+
 **Video tag**
+
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/video.png)
 
 **Output:**
+
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/Html_output.png)
 Headings and unordered list
 
