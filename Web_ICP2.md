@@ -17,28 +17,26 @@ span elements, two different types of lists, images, video with controls like pa
 
 **Code snippets:**
 
-Index.html
+**Index.html**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/index_html.png)
 
+**Headings, paragraph, em tag, div elements and ordered list**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/Headings_Ordered_list.png)
 
+**unordered list**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/unordered_list.png)
 
-Headings and unordered list
+**two div and span tags**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/Div.png)
 
+**footer, images and hyperlinks**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/footer.png)
 
-
-Ordered list, paragraph, strong tag, div elements
-
-
-
-Video tag
-
-
-
-Images and Hyperlink
-
-
+**Video tag**
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/video.png)
 
 **Output:**
-
+![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP2/Documentation/Html_output.png)
 Headings and unordered list
 
 
