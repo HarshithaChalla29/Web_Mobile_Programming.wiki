@@ -22,7 +22,7 @@ The task in this ICP is to create a basic login application.
 
 To create a basic login application, it should contain two text fields for the username and password. Along with the text fields, it should contain the button activity which should validate the user name and password and then redirect to the main home page.
 
-To achieve the above requirement, the layout file for the login page is as follows: 
+The layout file for the login page is as follows: 
 
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP8/Documentation/edittext.JPG)
 
