@@ -16,7 +16,7 @@ To do the above task, we require an email intent for order summary. The code to 
 
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP9/Documentation/code1.JPG)
 
-The layout file for email is as follows:
+The layout file for app is as follows:
 
 ![](https://github.com/HarshithaChalla29/Web_Mobile_Programming/blob/main/ICP9/Documentation/code2.JPG)
 
